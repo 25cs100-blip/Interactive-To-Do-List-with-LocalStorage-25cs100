@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My To-Do List</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>My To-Do List</h1>
+        <p class="subtitle">Organize your day, one task at a time!</p>
+
+        <!-- Add Task Form -->
+        <form id="form">
+            <input
+                type="text"
+                id="text"
+                placeholder="Enter your task..."
+                autocomplete="off"
+                maxlength="150"
+            >
+
+            <button type="submit" class="add-btn">Add Task</button>
+        </form>
+
+        <!-- Task Counter -->
+        <p id="count">0 left</p>
+
+        <!-- Task List -->
+        <ul id="list"></ul>
+
+        <p class="footer-text">Stay focused. Stay productive!</p>
+
+    </main>
+
+</body>
+</html>
